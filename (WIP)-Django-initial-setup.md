@@ -136,10 +136,10 @@ Set the PATH environment variable permanently:
 
 Windows
 ```bash
-   setx PATH "%PATH%;C:\Users\<YourUsername>\PycharmProjects\billova\env\Scripts"
+setx PATH "%PATH%;C:\Users\<YourUsername>\PycharmProjects\billova\env\Scripts"
 ```
 Verify the setup:
 * Open a new Command Prompt window (to ensure the changes take effect) and check if the path was added successfully:
 ```bash
-   echo %PATH%
+echo %PATH%
 ```
