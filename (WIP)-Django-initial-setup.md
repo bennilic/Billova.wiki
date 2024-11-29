@@ -126,5 +126,5 @@ Set the Path for python or pip
 Windows
 
 ```bash
-   setx PATH "%PATH%; <PATH>" #e.g C: \Users\si|PycharmProjects|SAMJ-Django-TBC\env|Scripts
+   setx PATH "%PATH%; <PATH>" #e.g C: \Users\si|PycharmProjects|billova\env|Scripts
 ```
