@@ -129,7 +129,7 @@ git config --global core.autocrlf true
 #### Set the Path for python or pip
 Assuming your virtual environment is located at C:\Users\<YourUsername>\PycharmProjects\billova\env, the Scripts folder would be at:
 ```bash
-   C:\Users\<YourUsername>\PycharmProjects\billova\env\Scripts
+C:\Users\<YourUsername>\PycharmProjects\billova\env\Scripts
 ```
 
 Set the PATH environment variable permanently:
