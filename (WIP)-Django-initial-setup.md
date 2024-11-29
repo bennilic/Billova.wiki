@@ -4,6 +4,11 @@
 2. Install pip (and or update it)
    1. See : [PIP Installation](https://pip.pypa.io/en/stable/installation/)
 
+### Test Python and pip
+```bash
+python --version
+pip --version
+```
 
 ### Django Project Creation
 
@@ -121,10 +126,20 @@ git config --global core.autocrlf true
 
 ### Path
 
-Set the Path for python or pip
+#### Set the Path for python or pip
+Assuming your virtual environment is located at C:\Users\<YourUsername>\PycharmProjects\billova\env, the Scripts folder would be at:
+```bash
+   C:\Users\<YourUsername>\PycharmProjects\billova\env\Scripts
+```
+
+Set the PATH environment variable permanently:
 
 Windows
-
 ```bash
-   setx PATH "%PATH%; <PATH>" #e.g C: \Users\si|PycharmProjects|billova\env|Scripts
+   setx PATH "%PATH%;C:\Users\<YourUsername>\PycharmProjects\billova\env\Scripts"
+```
+Verify the setup:
+* Open a new Command Prompt window (to ensure the changes take effect) and check if the path was added successfully:
+```bash
+   echo %PATH%
 ```
