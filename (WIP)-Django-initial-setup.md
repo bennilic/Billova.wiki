@@ -1,3 +1,6 @@
+### Check also this tutorial on how to activate virtual env and install packages in it
+https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/
+
 ### Prerequisites
 1. Install Python3
    1. See: [Python Downloads](https://www.python.org/downloads/)
